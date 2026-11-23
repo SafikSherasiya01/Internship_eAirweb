@@ -1,7 +1,13 @@
 *{
     font-family: 'Times New Roman', Times, serif;
+    
 }
-
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
 #main-heading{
     text-align: center;
 }

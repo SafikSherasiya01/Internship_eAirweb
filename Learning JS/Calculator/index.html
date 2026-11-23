@@ -3,6 +3,9 @@
 <head>
     <title>Calculator</title>
     <style>
+        body{
+            margin-top: 100px;
+        }
         .container{
             border: 1px solid black;
             height: 450px;
@@ -41,6 +44,7 @@
     </style>
 </head>
 <body>
+    <center>
     <div class="container">
             <input type="text" id="display" >
         <div id="buttons">
@@ -79,7 +83,7 @@
         currentDisplay = result;
         document.querySelector('#display').value = currentDisplay;">=</div>
         </div>
-    </div>
+    </div></center>
     <script>
         let currentDisplay = '';
         document.querySelector('#display').value = currentDisplay;

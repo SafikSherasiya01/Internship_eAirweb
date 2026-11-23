@@ -10,6 +10,21 @@
 
 
     <script>
+        //print in coonsole
+        console.log('Welcome to recap of js');
+        //If you want to show error in console
+        console.error('This is an error');
+        //If you want to show warning in console
+        console.warn('This is warning');
+
+        //alert,confirm,prompt
+        alert('TO open this your age should be 13+');//alert
+        confirm('Are you 13 year old??');//confirm
+        prompt('Welcome to my website can i know your good name..');
+
+
+
+
         // variable decarlation
         // var , let , const
         var a = 2;
@@ -47,7 +62,7 @@
         console.log(d * e);//NaN
 
         //Array store more then one value
-        let arr = [1,2,3,4,5];
+        let arr = [1, 2, 3, 4, 5];
         console.log(arr);
         arr.push(6);//add one value at last
         console.log(arr);
@@ -59,7 +74,7 @@
         let arrObj = [{
             name: 'safik',
             age: 20
-        },{
+        }, {
             name: 'azim',
             age: 21
         }]
@@ -71,15 +86,15 @@
         //creating obj
         let obj = {
             name: 'safik',
-            age:20
+            age: 20
         }
         let obj1 = {
             name: 'azim',
-            age:21
+            age: 21
         }
         let obj2 = {
             name: 'nisar',
-            age:22
+            age: 22
         }
         //Accessing obj
         console.log(obj.name);
@@ -87,10 +102,10 @@
         console.log(obj2.name);
 
         //Function inside object
-        let objFun ={
+        let objFun = {
             name: 'Xman',
-            Age : 500,
-            man(){//function
+            Age: 500,
+            man() {//function
                 console.log('hello')//method
             }
         }
@@ -104,54 +119,63 @@
         greeting();
 
         //Default parameter
-        function greet(name) {
-            console.log(`Welcome Uncle......${name}`)
+        function greet(name = 'Guest') {
+            console.log(`Welcome ${name}`);
         }
-        greet('safik');
+
+        greet();       // Welcome Guest
+        greet('Safik'); // Welcome Safik
 
         //Function with parameter
-        function sum1(num1,num2){
-            console.log(num1+num2);
+        function sum1(num1, num2) {
+            console.log(num1 + num2);
         }
-        sum1(2,5);
+        sum1(2, 5);
 
         //Function using =>
-         let name1 = (num) =>  num*num ;
-         console.log(name1(2));
+        let name1 = (num) => num * num;
+        console.log(name1(2));
 
-         let add = (num3,num4) => {
-            console.log(num3+num4);
-         }
-         add(5,6);
+        let add = (num3, num4) => {
+            console.log(num3 + num4);
+        }
+        add(5, 6);
 
         //  Anonymous Function
-         let x1 = function(){
+        let x1 = function () {
             console.log('Anonymous Function')
-         }
-         x1();
+        }
+        x1();
 
-         //Loops
-         //while
-         x=0;
-         while(x<5){
+        //Loops
+        //while
+        x = 0;
+        while (x < 5) {
             console.log('hello');
             x++;
-         }
+        }
 
-         //Do While
-         ii=1;
-         do{
+        //Do While
+        ii = 1;
+        do {
             console.log('Dooooooo')
             ii++;
-         }
-         while(ii<=12); 
+        }
+        while (ii <= 12);
 
-         //for
-         for(i = 1; i <= 10; i++){
+        //for
+        for (i = 1; i <= 10; i++) {
             console.log('sorry')
-         }
-         //
+        }
+        //Foreach
+        let arrr = [1, 2, 34, 5, 6]
+        arrr.forEach(element => {
+            console.log(element);
+        });
         
+
+
+
 
     </script>
 </body>
